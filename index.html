@@ -2,44 +2,54 @@
 <html lang="sr">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>OET 1 — teorijska pitanja</title>
   <style>
     body {
-      max-width: 850px;
-      margin: 40px auto;
+      max-width: 1000px;
+      margin: 32px auto;
       padding: 0 18px;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
+      font: 16px/1.6 Arial, sans-serif;
       color: #222;
+      background: #fff;
     }
-    h1, h2 { color: #174a72; }
+    h1 { color: #174a72; }
+    h2 {
+      margin-top: 36px;
+      padding-bottom: 7px;
+      border-bottom: 2px solid #174a72;
+      color: #174a72;
+    }
+    .meta { color: #555; }
     .pitanje {
-      margin: 16px 0;
-      padding: 14px;
-      background: #f1f6fa;
+      margin: 20px 0;
+      padding: 16px;
+      border: 1px solid #ddd;
       border-radius: 8px;
     }
+    .naslov-pitanja { font-weight: bold; }
+    .datumi { color: #666; font-size: 14px; }
+    details { margin-top: 12px; }
+    summary { color: #174a72; cursor: pointer; font-weight: bold; }
   </style>
 </head>
 <body>
   <h1>OET 1 — teorijska pitanja</h1>
-  <p>Pitanja sa ispitnih rokova, razvrstana po oblastima.</p>
+  <p class="meta">Pitanja sa ispitnih rokova. Oznaka ×N pokazuje koliko puta se pitanje pojavilo.</p>
 
-  <h2>Elektrostatika</h2>
-  <div class="pitanje">
-    <strong>Pitanje 1</strong>
-    <p>Ovde ćemo dodati prvo pitanje iz ispitnog roka.</p>
+  <h2>Oblast 1</h2>
+
+  <article class="pitanje">
+    <div class="naslov-pitanja">1. Pitanje iz OET 1 ×1</div>
+    <div class="datumi">Ispitni rok: datum roka</div>
+    <p>Ovde ćemo uneti tekst pitanja.</p>
     <details>
-      <summary>Prikaži odgovor</summary>
-      <p>Ovde ćemo dodati objašnjen odgovor.</p>
+      <summary>Odgovor</summary>
+      <p>Ovde ćemo uneti odgovor i objašnjenje.</p>
     </details>
-  </div>
+  </article>
 
-  <h2>Jednosmerne struje</h2>
-  <p>Pitanja iz ove oblasti ćemo dodati ovde.</p>
-
-  <h2>Elektromagnetizam</h2>
+  <h2>Oblast 2</h2>
   <p>Pitanja iz ove oblasti ćemo dodati ovde.</p>
 </body>
 </html>
